@@ -30,17 +30,18 @@ Material appears here as the course progresses.
 
 ## Project
 
-Hand in the evening before the oral, in one message to the teacher:
+Brief: [project_brief.pdf](project/project_brief.pdf)
 
-1. **Slides**: five slides plus a title slide, in English, as a PDF. 10 minutes,
-   every member speaks.
+Deadline: 13/12 at 23h59.
+
+1. **Slides**: in English, as a PDF. 10 minutes.
 2. **Note to the owner**: one page, 300 words at most, for a reader with no
    technical training. Every number with its unit.
 3. **TP1 notebook**: executed from top to bottom, record sheet and answers
    filled in. The carbon values come from TD3.
 
 Grade out of 20: 18 points for the group, 2 individual points from the answers
-to the questions. Questions cover the whole course.
+to the questions.
 
 ## Slides
 
@@ -56,6 +57,7 @@ to the questions. Questions cover the whole course.
 | TD1 | The bill and the energy balance, school case | [td1_bill_and_balance.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/td1_bill_and_balance.ipynb) | [td1_bill_and_balance.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/corrections/td1_bill_and_balance.ipynb) |
 | TD2 | Time value of money | [td2_time_value.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/td2_time_value.ipynb) | [td2_time_value.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/corrections/td2_time_value.ipynb) |
 | TD3 | Carbon balance | [td3_carbon_and_rules.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/td3_carbon_and_rules.ipynb) | [td3_carbon_and_rules.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/corrections/td3_carbon_and_rules.ipynb) |
+| TP1 | Your building: energy, money and risk | [tp1_energy_and_money.ipynb](https://colab.research.google.com/github/Mohamed-ENNHIRI/PROJ951/blob/main/notebooks/tp1_energy_and_money.ipynb) | none, graded project |
 
 Before running anything: **File, Save a copy in Drive**. Without a copy, your
 work is lost when the tab closes.
